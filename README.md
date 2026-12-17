@@ -4,7 +4,7 @@ An interactive Python (Streamlit) dashboard built to analyze Amazon India sales,
 
 ## Live Dashboard Link
 Click here to view the live interactive dashboard:  
-[Open Amazon India Dashboard](AAPKA_LIVE_LINK_YAHAN_PASTE_KAREIN)
+[Open Amazon India Dashboard](https://amazon-india-dashboard-dngbrospbcm4cdyfoxrc4b.streamlit.app/)
 
 ## Features
 - **Executive Overview:** Total Sales, Profit, Profit Margin, Total Orders, Cancellation Rate, Monthly Trends & Order Status Breakdown.
